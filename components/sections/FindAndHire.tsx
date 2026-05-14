@@ -1,63 +1,53 @@
-const workerRoles = ["Doctor", "Nurse", "Lab Technician", "Pharmacist", "Physiotherapist", "Radiologist"];
-const hospitalFeatures = ["Post shifts instantly", "Verified professionals only", "Shift-based contracts", "Built-in payment system", "Shift log & compliance tracking"];
+import Image from "next/image";
 
 export default function FindAndHire() {
   return (
-    <section id="hire" className="py-24 px-6 bg-[#F7F7F7]">
+    <section id="hire" className="bg-[#F5EBDB] py-12 px-6">
       <div className="max-w-6xl mx-auto">
-        <div className="text-center mb-14">
-          <div className="inline-flex items-center gap-2 bg-white border border-[#2E865E]/20 rounded-full px-4 py-1.5 text-xs text-[#2E865E] font-semibold mb-4">
-            For Everyone
-          </div>
-          <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight">Find Your Next Job<br />And Hire</h2>
-        </div>
 
-        <div className="flex flex-col md:flex-row gap-6">
-          {/* For workers */}
-          <div className="flex-1 bg-[#D9EEE4] rounded-3xl p-8 flex flex-col border border-[#2E865E]/10">
-            <div className="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-sm">🏥</div>
-            <h3 className="text-2xl font-extrabold text-gray-900 mb-3">Find Your Next Job</h3>
-            <p className="text-gray-600 text-sm leading-relaxed mb-6">
-              Thousands of shift opportunities across Nigeria. Apply instantly, work flexibly, and get paid reliably after every shift.
+        {/* Full-width cream banner card */}
+        <div className="bg-[#FFC77D] rounded-3xl overflow-hidden flex flex-col lg:flex-row items-stretch min-h-[320px] relative">
+
+          {/* Left: text */}
+          <div className="flex-1 p-10 lg:p-14 flex flex-col justify-center relative z-10">
+            {/* Circle accent */}
+            <div className="absolute left-6 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full border-2 border-white/50 hidden lg:block" />
+
+            <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight mb-5">
+              Find Your Next Job<br />Or Professionals
+            </h2>
+            <p className="text-gray-800 text-sm leading-relaxed max-w-sm mb-8">
+              Sign up today and get your next locum or full-time job. Sign up as an organisation, hire and manage all your staff and scheduling in one platform.
             </p>
-            <p className="text-xs font-semibold text-gray-500 uppercase tracking-widest mb-3">Open To</p>
-            <ul className="space-y-2 mb-8 flex-1">
-              {workerRoles.map((role) => (
-                <li key={role} className="flex items-center gap-2.5 text-sm text-gray-700">
-                  <span className="w-1.5 h-1.5 bg-[#2E865E] rounded-full" />{role}
-                </li>
-              ))}
-            </ul>
-            <a href="#" className="block bg-[#2E865E] text-white font-bold py-4 rounded-2xl text-center hover:bg-[#236B4A] transition-all shadow-lg shadow-[#2E865E]/20 hover:-translate-y-0.5">
-              Find Jobs →
-            </a>
+            <div>
+              <a
+                href="#"
+                className="inline-block bg-[#2E865E] text-white font-bold px-8 py-3.5 rounded-full hover:bg-[#236B4A] transition-all shadow-lg shadow-[#2E865E]/25 hover:-translate-y-0.5 text-sm"
+              >
+                Download App
+              </a>
+            </div>
+
+            {/* Subtle grid lines on left panel */}
+            <div className="absolute inset-0 opacity-10 pointer-events-none"
+              style={{
+                backgroundImage: "linear-gradient(#000 1px, transparent 1px), linear-gradient(90deg, #000 1px, transparent 1px)",
+                backgroundSize: "40px 40px",
+              }}
+            />
           </div>
 
-          {/* Divider */}
-          <div className="hidden md:flex flex-col items-center justify-center px-2">
-            <div className="w-px flex-1 bg-gray-300" />
-            <div className="w-10 h-10 rounded-full bg-white border-2 border-gray-200 flex items-center justify-center text-xs font-bold text-gray-400 my-3">OR</div>
-            <div className="w-px flex-1 bg-gray-300" />
-          </div>
-
-          {/* For hospitals */}
-          <div className="flex-1 bg-[#87CEEA]/15 rounded-3xl p-8 flex flex-col border border-[#87CEEA]/30">
-            <div className="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-sm">🏨</div>
-            <h3 className="text-2xl font-extrabold text-gray-900 mb-3">Hire Professionals</h3>
-            <p className="text-gray-600 text-sm leading-relaxed mb-6">
-              Post your shift requirements and connect with verified, credentialed healthcare professionals immediately — no agency fees.
-            </p>
-            <p className="text-xs font-semibold text-gray-500 uppercase tracking-widest mb-3">What You Get</p>
-            <ul className="space-y-2 mb-8 flex-1">
-              {hospitalFeatures.map((f) => (
-                <li key={f} className="flex items-center gap-2.5 text-sm text-gray-700">
-                  <span className="w-1.5 h-1.5 bg-[#87CEEA] rounded-full" />{f}
-                </li>
-              ))}
-            </ul>
-            <a href="#" className="block bg-[#FFC77D] text-white font-bold py-4 rounded-2xl text-center hover:bg-[#F0A94A] transition-all shadow-lg shadow-[#FFC77D]/30 hover:-translate-y-0.5">
-              Post a Job →
-            </a>
+          {/* Right: green box + team photo */}
+          <div className="flex-shrink-0 lg:w-[46%] relative">
+            <div className="absolute inset-0 bg-[#2E865E] rounded-bl-none rounded-tl-none" />
+            <div className="relative h-full min-h-[280px]">
+              <Image
+                src="/assets/photo-team.png"
+                alt="Healthcare team"
+                fill
+                className="object-cover object-top"
+              />
+            </div>
           </div>
         </div>
       </div>

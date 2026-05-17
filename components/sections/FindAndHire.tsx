@@ -50,7 +50,12 @@ export default function FindAndHire() {
 
           <div
             className="relative w-full"
-            style={{ height: "260px", backgroundColor: "#3B6E52", borderRadius: "14px", overflow: "hidden",}}
+            style={{
+              height: "260px",
+              backgroundColor: "#3B6E52",
+              borderRadius: "14px",
+              overflow: "hidden",
+            }}
           >
             <Image
               src="/assets/photo-team.png"
@@ -69,6 +74,34 @@ export default function FindAndHire() {
             className="relative rounded-2xl overflow-hidden"
             style={{ backgroundColor: "#F5C07A" }}
           >
+            {/* subtle bottom connection system */}
+            <div className="absolute inset-0 pointer-events-none overflow-hidden">
+              {/* long horizontal line */}
+              <div
+                className="absolute left-0 right-0 h-px"
+                style={{
+                  bottom: "56px",
+                  background:
+                    "linear-gradient(to right, rgba(255,255,255,0.18), rgba(255,255,255,0.5), rgba(255,255,255,0.18))",
+                }}
+              />
+
+              {/* vertical faded lines */}
+              <div className="absolute inset-x-0 bottom-0 flex justify-between px-10">
+                {Array.from({ length: 8 }).map((_, i) => (
+                  <div
+                    key={i}
+                    className="w-px"
+                    style={{
+                      height: "56px",
+                      background:
+                        "linear-gradient(to bottom, rgba(255,255,255,0.45), rgba(255,255,255,0))",
+                    }}
+                  />
+                ))}
+              </div>
+            </div>
+
             <div
               className="absolute inset-0 pointer-events-none"
               style={{

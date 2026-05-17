@@ -22,7 +22,7 @@ export default function HowItWorks() {
           </p>
         </div>
 
-        <div className="flex flex-col lg:grid lg:grid-cols-4 gap-4 lg:gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5 lg:gap-5">
           {steps.map((step, i) => (
             <div
               key={i}

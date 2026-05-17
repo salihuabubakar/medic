@@ -38,7 +38,7 @@ export default function Navbar() {
             </span>
           </Link>
 
-          <div className="hidden md:flex items-center gap-9 text-[15px] font-medium text-gray-800">
+          <div className="hidden min-[800px]:flex items-center gap-9 text-[15px] font-medium text-gray-800">
             {links.map((l) => (
               <a
                 key={l.label}
@@ -50,7 +50,7 @@ export default function Navbar() {
             ))}
           </div>
 
-          <div className="hidden md:block shrink-0">
+          <div className="hidden min-[800px]:block shrink-0">
             <a
               href="#"
               className="bg-[#3A8A63] text-white text-[15px] font-semibold px-7 py-2.5 rounded hover:bg-[#2E865E] transition-colors"
@@ -61,7 +61,7 @@ export default function Navbar() {
 
           {/* Mobile hamburger */}
           <button
-            className="md:hidden p-2 rounded-lg hover:bg-[#FFC77D]/20 transition-colors"
+            className="min-[800px]:hidden p-2 rounded-lg hover:bg-[#FFC77D]/20 transition-colors"
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label="Toggle menu"
           >
@@ -92,7 +92,7 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {menuOpen && (
-        <div className="md:hidden bg-[#F3EAD9] border-t border-[#FFC77D]/30 px-6 py-4 space-y-3">
+        <div className="min-[800px]:hidden bg-[#F3EAD9] border-t border-[#FFC77D]/30 px-6 py-4 space-y-3">
           {links.map((l) => (
             <a
               key={l.label}

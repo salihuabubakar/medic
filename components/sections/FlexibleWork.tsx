@@ -300,7 +300,7 @@ export default function FlexibleWork() {
         </div>
 
         {/* INTERACTIVE CONTROLS */}
-        <div className="hidden lg:flex justify-center gap-3 mb-8">
+        <div className="hidden min-[1172px]:flex justify-center gap-3 mb-8">
           {["Profile", "Find Shift", "Get Paid"].map((item, index) => (
             <button
               key={item}
@@ -321,7 +321,7 @@ export default function FlexibleWork() {
         </div>
 
         {/* DESKTOP FLOW */}
-        <div className="hidden lg:block h-[230px] overflow-hidden">
+        <div className="hidden min-[1172px]:block h-[230px] overflow-hidden">
           <div className="rounded-3xl p-6 bg-transparent">
             <div style={{ width: 1224, height: 440 }} className="mx-auto">
               <ReactFlow
@@ -344,8 +344,8 @@ export default function FlexibleWork() {
             </div>
           </div>
         </div>
-        {/* MOBILE STACK */}
-        <div className="lg:hidden flex flex-col pb-16">
+        {/* MOBILE / TABLET STACK */}
+        <div className="min-[1172px]:hidden flex flex-col pb-16">
           {[
             { Body: Card1Body, label: null },
             { Body: Card2Body, label: "Submit your details" },

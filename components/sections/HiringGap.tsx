@@ -33,8 +33,8 @@ export default function HiringGap() {
           </p>
         </div>
 
-        {/* Mobile: vertical / Desktop: 4-col */}
-        <div className="flex flex-col lg:grid lg:grid-cols-4 gap-4 lg:gap-5">
+        {/* Mobile: 1-col / Tablet: 2-col / Desktop: 4-col */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5 lg:gap-5">
           {cards.map((card, i) => (
             <div
               key={i}

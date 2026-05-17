@@ -1,58 +1,104 @@
 import Image from "next/image";
 
-export default function PlatformShowcase() {
+export default function PlatformHero() {
   return (
-    <section id="solution" className="relative overflow-hidden">
+    <section
+      id="solution"
+      className="relative"
+      style={{
+        background:
+          "linear-gradient(to bottom, #EFC787 0%, #EFC787 60%, #F5F5F4 60%, #F5F5F4 100%)",
+      }}
+    >
+      {/* faint grid on the amber portion */}
+      <div
+        className="absolute inset-x-0 top-0 h-[60%] opacity-[0.18] pointer-events-none"
+        style={{
+          backgroundImage:
+            "linear-gradient(rgba(255,255,255,.6) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.6) 1px, transparent 1px)",
+          backgroundSize: "64px 64px",
+        }}
+      />
 
-      {/* Top half — cream */}
-      <div className="bg-[#FFC77D] pt-16 lg:pt-20 pb-0 px-5 lg:px-6 relative">
-        {/* Grid pattern */}
-        <div className="absolute inset-0 opacity-20" style={{ backgroundImage: "linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)", backgroundSize: "60px 60px" }} />
-        {/* Circle accent */}
-        <div className="absolute top-16 left-10 lg:left-16 w-8 h-8 lg:w-10 lg:h-10 rounded-full border-2 border-white/60" />
-        {/* Plus accent */}
-        <div className="absolute top-16 right-10 lg:right-16 text-white/50 text-3xl font-thin select-none">+</div>
+      {/* decorative accents */}
+      <div className="absolute top-[150px] left-10 lg:left-16 w-8 h-8 lg:w-9 lg:h-9 rounded-full border-2 border-white/70 z-10" />
+      <div
+        className="absolute inset-x-0 h-px bg-white/50 z-10 hidden lg:block"
+        style={{ top: "60%", transform: "translateY(-0.5px)" }}
+      />
+      <div
+        className="absolute right-24 w-3.5 h-3.5 rounded-full bg-white z-10 hidden lg:block"
+        style={{ top: "60%", transform: "translateY(-50%)" }}
+      />
 
-        <div className="relative max-w-6xl mx-auto">
-          {/* Heading */}
-          <div className="text-center mb-12 lg:mb-16">
-            <div className="inline-flex items-center gap-2 bg-white/80 border border-white rounded-full px-4 py-1.5 text-xs text-[#2E865E] font-semibold mb-5 shadow-sm">
-              <span className="w-2 h-2 bg-[#87CEEA] rounded-full" />
+      <div className="relative z-10 pt-16 lg:pt-20">
+        <div className="max-w-6xl mx-auto px-5 lg:px-6">
+          <div className="text-center mb-12 lg:mb-14">
+            <div className="inline-flex items-center gap-2 bg-white rounded-full px-4 py-1.5 text-xs text-gray-800 font-semibold mb-5 shadow-sm">
+              <span className="w-2 h-2 bg-[#5A9BD4] rounded-full" />
               Our Solution
             </div>
-            <h2 className="text-3xl lg:text-5xl font-extrabold text-gray-900 leading-tight mb-4">
-              A Platform That<br />Bridges The Gap
+            <h2 className="text-3xl lg:text-[48px] font-extrabold text-[#1A1A1A] leading-[1.1] tracking-tight mb-4">
+              A Platform That
+              <br />
+              Bridges The Gap
             </h2>
-            <p className="text-gray-700 text-sm max-w-xs lg:max-w-lg mx-auto leading-relaxed">
-              The easy, transparent fulfillment of your increasingly active medical healthcare offering both locum and full-time opportunities.
+            <p className="text-gray-700 text-sm lg:text-[15px] max-w-xs lg:max-w-[480px] mx-auto leading-relaxed">
+              The easy, transparent fulfilment of staffing for healthcare
+              facilities, offering both locum and full-time opportunities.
             </p>
           </div>
 
-          {/* Phones — straddling both bg sections */}
-          {/* Desktop: 3 phones */}
-          <div className="hidden lg:flex items-end justify-center gap-0 relative z-10">
-            <div className="w-56 rounded-[2.2rem] overflow-hidden shadow-2xl border-[5px] border-gray-900 translate-x-8 translate-y-10 z-10 opacity-95">
-              <Image src="/assets/app-search.png" alt="Search jobs" width={224} height={460} className="w-full" />
+          <div className="hidden lg:flex items-end justify-center gap-9 relative z-10">
+            <div className="w-[218px] rounded-[2.2rem] overflow-hidden border-[5px] border-gray-900">
+              <Image
+                src="/assets/app-search.png"
+                alt="Search jobs"
+                width={218}
+                height={448}
+                className="w-full block"
+              />
             </div>
-            <div className="w-64 rounded-[2.2rem] overflow-hidden shadow-[0_32px_80px_rgba(0,0,0,0.3)] border-[5px] border-gray-900 z-20 relative">
-              <Image src="/assets/app-offer.png" alt="Job offer" width={256} height={520} className="w-full" />
+
+            <div className="rounded-[2.5rem] shadow-[0_36px_80px_rgba(0,0,0,0.32)]">
+              <div className="w-[246px] rounded-[2.5rem] overflow-hidden border-[5px] border-gray-900">
+                <Image
+                  src="/assets/app-offer.png"
+                  alt="Job offer"
+                  width={246}
+                  height={512}
+                  className="w-full block"
+                  priority
+                />
+              </div>
             </div>
-            <div className="w-56 rounded-[2.2rem] overflow-hidden shadow-2xl border-[5px] border-gray-900 -translate-x-8 translate-y-10 z-10 opacity-95">
-              <Image src="/assets/app-active.png" alt="Active shift" width={224} height={460} className="w-full" />
+
+            <div className="w-[218px] rounded-[2.2rem] overflow-hidden border-[5px] border-gray-900">
+              <Image
+                src="/assets/app-active.png"
+                alt="Active shift"
+                width={218}
+                height={448}
+                className="w-full block"
+              />
             </div>
           </div>
 
           {/* Mobile: single phone */}
           <div className="flex lg:hidden justify-center relative z-10">
-            <div className="w-56 rounded-[2.2rem] overflow-hidden shadow-2xl border-[5px] border-gray-900">
-              <Image src="/assets/app-offer.png" alt="Job offer" width={224} height={460} className="w-full" />
+            <div className="w-56 rounded-[2.2rem] overflow-hidden border-[5px] border-gray-900 shadow-2xl">
+              <Image
+                src="/assets/app-offer.png"
+                alt="Job offer"
+                width={224}
+                height={466}
+                className="w-full block"
+                priority
+              />
             </div>
           </div>
         </div>
       </div>
-
-      {/* Bottom half — light gray, provides bg for bottom of phones */}
-      <div className="bg-[#F7F7F7] pt-32 lg:pt-40 pb-0" />
     </section>
   );
 }

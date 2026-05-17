@@ -32,10 +32,22 @@ export default function Footer() {
       label: "Instagram",
       href: "#",
       icon: (
-        <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+        <svg
+          className="w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+          viewBox="0 0 24 24"
+        >
           <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
           <circle cx="12" cy="12" r="4" />
-          <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none" />
+          <circle
+            cx="17.5"
+            cy="6.5"
+            r="0.5"
+            fill="currentColor"
+            stroke="none"
+          />
         </svg>
       ),
     },
@@ -44,16 +56,29 @@ export default function Footer() {
   return (
     <footer className="bg-[#2E865E] px-6 pt-16 pb-8">
       <div className="max-w-6xl mx-auto text-center">
-
         {/* Logo */}
         <div className="flex items-center justify-center gap-2 mb-6">
           {/* Stethoscope icon */}
-          <svg className="w-6 h-6 text-[#FFC77D]" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-            <path d="M4.8 2.3A.3.3 0 105 2H4a2 2 0 00-2 2v5a6 6 0 006 6 6 6 0 006-6V4a2 2 0 00-2-2h-1a.2.2 0 10.3.3" strokeLinecap="round"/>
-            <path d="M8 15v1a6 6 0 006 6 6 6 0 006-6v-4" strokeLinecap="round"/>
+          <svg
+            className="w-6 h-6 text-[#FFC77D]"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M4.8 2.3A.3.3 0 105 2H4a2 2 0 00-2 2v5a6 6 0 006 6 6 6 0 006-6V4a2 2 0 00-2-2h-1a.2.2 0 10.3.3"
+              strokeLinecap="round"
+            />
+            <path
+              d="M8 15v1a6 6 0 006 6 6 6 0 006-6v-4"
+              strokeLinecap="round"
+            />
             <circle cx="20" cy="10" r="2" />
           </svg>
-          <span className="font-bold text-white text-xl tracking-tight">Medics Link</span>
+          <span className="font-bold text-white text-xl tracking-tight">
+            Medico Link
+          </span>
         </div>
 
         {/* Tagline */}
@@ -61,7 +86,8 @@ export default function Footer() {
           Serving Both Health Workers and Health Organizations
         </p>
         <p className="text-white/70 text-sm max-w-sm mx-auto leading-relaxed mb-10">
-          Your innovative platform for locum and full-time health work opportunities.
+          Your innovative platform for locum and full-time health work
+          opportunities.
         </p>
 
         {/* Contact info */}
@@ -94,7 +120,8 @@ export default function Footer() {
 
         {/* Copyright */}
         <p className="text-white/50 text-xs">
-          Copyright © {new Date().getFullYear()} Medico Link. All Rights Reserved.
+          Copyright © {new Date().getFullYear()} Medico Link. All Rights
+          Reserved.
         </p>
       </div>
     </footer>

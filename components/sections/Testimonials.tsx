@@ -2,61 +2,85 @@ import Image from "next/image";
 
 const testimonials = [
   {
-    name: "Dr. Amaka Okonkwo",
+    name: "Dr. Amaka C.",
     role: "Consultant Physician",
     img: "/assets/photo-doctor.png",
-    quote: "Medico Link has completely changed how I work. I pick my shifts around my schedule and the payment is always on time. It's freedom I never had before.",
-    rating: 5,
-    accent: "border-t-[#2E865E]",
+    quote:
+      "Medico Link has completely changed how I work. I pick my shifts around my schedule and the payment is always on time. It's freedom I never had before working as a locum physician.",
   },
   {
     name: "Favour Genesis",
-    role: "Hiring Manager, Oakland Hospital",
+    role: "Hiring Manager, Neutral",
     img: "/assets/photo-team.png",
-    quote: "We used to spend days finding locum staff through agencies. Now we post a shift and have qualified applicants within hours. An incredible platform.",
-    rating: 5,
-    accent: "border-t-[#87CEEA]",
+    quote:
+      "We used to spend days finding locum staff through agencies. Now we post a shift and have qualified applicants within hours. An incredible platform for our hiring team.",
   },
   {
     name: "Nurse Chisom Eze",
     role: "Registered Nurse",
     img: "/assets/photo-ward.jpg",
-    quote: "As a nurse with a young family, the flexibility Medico Link offers is a lifesaver. I work when I want, earn great pay, and never feel overworked.",
-    rating: 5,
-    accent: "border-t-[#FFC77D]",
+    quote:
+      "As a nurse with a young family, the flexibility Medico Link offers is a lifesaver. I work when I want, earn great pay, and never feel overworked or undervalued at all.",
+  },
+  {
+    name: "Yusuf Alhassane",
+    role: "Consultant, hospital",
+    img: "/assets/photo-doctor.png",
+    quote:
+      "We are doing great to be the staff of Clinic Serene for our work and ours, but when it came to this platform. There are many new opportunities and I had no idea to choose — and I'm Certified Doctor.",
   },
 ];
 
 export default function Testimonials() {
   return (
-    <section className="py-24 px-6 bg-white">
+    <section className="py-20 px-6 bg-white">
       <div className="max-w-6xl mx-auto">
-        <div className="text-center mb-14">
-          <div className="inline-flex items-center gap-2 bg-[#F7F7F7] border border-gray-200 rounded-full px-4 py-1.5 text-xs text-[#2E865E] font-semibold mb-4">
+        <div className="text-center mb-12">
+          <div className="inline-flex items-center gap-2 bg-[#F1E9D8] rounded-full px-4 py-1.5 text-xs text-gray-700 font-semibold mb-6">
+            <span className="w-2 h-2 bg-[#5A9BD4] rounded-full" />
             Testimonials
           </div>
-          <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900">What People Are Saying</h2>
+
+          <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight mb-4">
+            What Our Users Are Saying
+          </h2>
+
+          <p className="text-gray-400 text-sm max-w-sm mx-auto leading-relaxed">
+            We are always improving, driven by real feedback from the healthcare
+            professionals and organisations who use our platform every day.
+          </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6">
-          {testimonials.map((t, i) => (
-            <div key={t.name} className={`bg-[#F7F7F7] rounded-2xl p-7 shadow-sm border-t-4 ${t.accent} hover:shadow-lg hover:-translate-y-1 transition-all duration-300 flex flex-col ${i === 1 ? "md:mt-6" : ""}`}>
-              {/* Stars */}
-              <div className="flex items-center gap-1 mb-4">
-                {Array.from({ length: t.rating }).map((_, j) => (
-                  <span key={j} className="text-[#FFC77D]">★</span>
-                ))}
-              </div>
-              {/* Quote */}
-              <p className="text-gray-600 text-sm leading-relaxed mb-6 flex-1 italic">&ldquo;{t.quote}&rdquo;</p>
+        {/* 4-column card grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          {testimonials.map((t) => (
+            <div
+              key={t.name}
+              className="bg-white rounded-2xl p-5 flex flex-col justify-between border border-[#F0C886] border-r-[3px] border-b-4 transition-colors duration-300 hover:border-[#E8B567]"
+            >
+              {/* Quote text */}
+              <p className="text-gray-500 text-xs leading-relaxed mb-6">
+                {t.quote}
+              </p>
+
               {/* Author */}
-              <div className="flex items-center gap-3 pt-4 border-t border-gray-200">
-                <div className="w-11 h-11 rounded-full overflow-hidden bg-gray-200 flex-shrink-0 ring-2 ring-[#D9EEE4]">
-                  <Image src={t.img} alt={t.name} width={44} height={44} className="w-full h-full object-cover" />
+              <div className="flex items-center gap-2.5">
+                <div className="w-9 h-9 rounded-full overflow-hidden bg-gray-200 flex-shrink-0">
+                  <Image
+                    src={t.img}
+                    alt={t.name}
+                    width={36}
+                    height={36}
+                    className="w-full h-full object-cover"
+                  />
                 </div>
                 <div>
-                  <p className="text-sm font-bold text-gray-900">{t.name}</p>
-                  <p className="text-xs text-gray-500">{t.role}</p>
+                  <p className="text-xs font-bold text-gray-900 leading-tight">
+                    {t.name}
+                  </p>
+                  <p className="text-[10px] text-gray-400 leading-tight mt-0.5">
+                    {t.role}
+                  </p>
                 </div>
               </div>
             </div>

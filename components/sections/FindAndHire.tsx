@@ -103,17 +103,6 @@ export default function FindAndHire() {
             </div>
 
             <div
-              className="absolute inset-0 pointer-events-none"
-              style={{
-                backgroundImage: `
-                  linear-gradient(to right, rgba(200,155,60,0.35) 1px, transparent 1px),
-                  linear-gradient(to bottom, rgba(200,155,60,0.35) 1px, transparent 1px)
-                `,
-                backgroundSize: "25% 50%",
-              }}
-            />
-
-            <div
               className="relative flex flex-row items-stretch"
               style={{ minHeight: "360px" }}
             >

@@ -77,7 +77,7 @@ export default function Footer() {
             <circle cx="20" cy="10" r="2" />
           </svg>
           <span className="font-bold text-white text-xl tracking-tight">
-            Medico Link
+            Medics Link
           </span>
         </div>
 
@@ -85,20 +85,19 @@ export default function Footer() {
         <p className="text-white font-semibold text-base mb-2">
           Serving Both Health Workers and Health Organizations
         </p>
-        <p className="text-white/70 text-sm max-w-sm mx-auto leading-relaxed mb-10">
-          Your innovative platform for locum and full-time health work
-          opportunities.
+        <p className="text-white text-sm max-w-sm mx-auto leading-relaxed mb-10">
+          Here to connect you with top professionals with the best talents
         </p>
 
         {/* Contact info */}
-        <p className="text-white/60 text-xs font-semibold uppercase tracking-widest mb-2">
+        <p className="text-white text-xs font-semibold uppercase tracking-widest mb-2">
           Contact Info
         </p>
         <a
           href="mailto:hello@medicolink.com"
-          className="text-white/80 text-sm hover:text-white transition-colors mb-6 block"
+          className="text-white text-sm hover:text-white transition-colors mb-6 block"
         >
-          hello@medicolink.com
+          medicslink@gmail.com
         </a>
 
         {/* Social icons */}
@@ -116,11 +115,11 @@ export default function Footer() {
         </div>
 
         {/* Divider */}
-        <div className="border-t border-white/20 mb-8" />
+        <div className="border-t border-white/50 mb-8" />
 
         {/* Copyright */}
-        <p className="text-white/50 text-xs">
-          Copyright © {new Date().getFullYear()} Medico Link. All Rights
+        <p className="text-white text-xs">
+          Copyright © {new Date().getFullYear()} Medics Link. All Rights
           Reserved.
         </p>
       </div>

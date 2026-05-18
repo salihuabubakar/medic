@@ -1,15 +1,15 @@
 const cards = [
   {
-    text: "Finding qualified professionals is a challenge for many healthcare employers.",
+    text: "Finding qualified candidates is a significant challenge.",
   },
   {
-    text: "No clear platform exists for clinicians seeking flexible and part-time placements.",
+    text: "Hiring processes are often lengthy and inefficient.",
   },
   {
-    text: "Posting free job adverts and attracting only manually vetted candidates.",
+    text: "Agency fees are expensive and eat into already limited budgets.",
   },
   {
-    text: "Communication barriers between facilities and healthcare professionals.",
+    text: "Communication between facilities and professionals is often disjointed and ineffective.",
   },
 ];
 
@@ -18,8 +18,8 @@ export default function HiringGap() {
     <section id="about" className="py-16 lg:py-24 px-5 lg:px-6 bg-white">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-10 lg:mb-12">
-          <div className="inline-flex items-center gap-2 bg-[#faf3ea] border-none rounded-full px-4 py-1.5 text-xs text-gray-800 font-semibold mb-5">
-            <span className="w-2.5 h-2.5 bg-[#5A9BD4] rounded-full" />
+          <div className="inline-flex items-center gap-2 bg-[#F5EBDB] border-none rounded-full px-[20px] py-[15px] text-sm text-[#000000] mb-5">
+            <span className="w-[16px] h-[16px] bg-[#16A1FD] rounded-full animate-pulse" />
             Problem Statement
           </div>
 
@@ -28,7 +28,7 @@ export default function HiringGap() {
             <br className="lg:hidden" /> Hiring Gap
           </h2>
 
-          <p className="text-gray-500 text-sm lg:text-[15px] max-w-xs lg:max-w-lg mx-auto">
+          <p className="text-[#000000] text-sm lg:text-[15px] max-w-xs lg:max-w-lg mx-auto">
             A disconnect between facilities and healthcare professionals.
           </p>
         </div>
@@ -38,9 +38,9 @@ export default function HiringGap() {
           {cards.map((card, i) => (
             <div
               key={i}
-              className="bg-white rounded-2xl p-5 lg:p-6 border border-[#F0C886] border-r-[3px] border-b-4 transition-colors duration-300 hover:border-[#E8B567]"
+              className="bg-white flex flex-row items-center rounded-2xl p-5 lg:p-6 border border-[#FFC77D] border-r-[6px] border-b-6 border-[3px] transition-colors duration-300 hover:border-[#E8B567] shadow-[rgba(255, 199, 125, 1)]"
             >
-              <p className="text-gray-600 text-sm leading-relaxed">
+              <p className="text-[#1F1F1F] leading-relaxed">
                 {card.text}
               </p>
             </div>

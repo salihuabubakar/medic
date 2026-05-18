@@ -6,28 +6,28 @@ const testimonials = [
     role: "Consultant Physician",
     img: "/assets/photo-doctor.png",
     quote:
-      "Medico Link has completely changed how I work. I pick my shifts around my schedule and the payment is always on time. It's freedom I never had before working as a locum physician.",
+      "Medics Link has streamlined our staffing process, saving us time and resources. The app’s friendly UI and robust features have made it so easy to find and manage staff, ensuring...",
   },
   {
     name: "Favour Genesis",
     role: "Hiring Manager, Neutral",
     img: "/assets/photo-team.png",
     quote:
-      "We used to spend days finding locum staff through agencies. Now we post a shift and have qualified applicants within hours. An incredible platform for our hiring team.",
+      "I've been using Medics Link for a few months now, and it's been a game-changer! I can easily browse shifts that fit my schedule and skills, and the app makes it simple to manage my bookings...",
   },
   {
     name: "Nurse Chisom Eze",
     role: "Registered Nurse",
     img: "/assets/photo-ward.jpg",
     quote:
-      "As a nurse with a young family, the flexibility Medico Link offers is a lifesaver. I work when I want, earn great pay, and never feel overworked or undervalued at all.",
+      "Medics Link has helped me find flexible work that suits my lifestyle. The app is user-friendly, and the support team is always available to assist. I love that I can choose from various shifts and facilities...",
   },
   {
     name: "Yusuf Alhassane",
-    role: "Consultant, hospital",
+    role: "Human Resource",
     img: "/assets/photo-doctor.png",
     quote:
-      "We are doing great to be the staff of Clinic Serene for our work and ours, but when it came to this platform. There are many new opportunities and I had no idea to choose — and I'm Certified Doctor.",
+      "We were struggling to find qualified candidates for our open positions, but Medics Link has been a lifesaver! The app has connected us with talented healthcare professionals, and the more efficient. ",
   },
 ];
 
@@ -36,18 +36,17 @@ export default function Testimonials() {
     <section className="py-20 px-6 bg-white">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-12">
-          <div className="inline-flex items-center gap-2 bg-[#F1E9D8] rounded-full px-4 py-1.5 text-xs text-gray-700 font-semibold mb-6">
-            <span className="w-2 h-2 bg-[#5A9BD4] rounded-full" />
+          <div className="inline-flex items-center gap-2 bg-[#F5EBDB] rounded-full px-[20px] py-[15px] text-sm border-none text-[#000000] mb-6">
+            <span className="w-[16px] h-[16px] bg-[#16A1FD] rounded-full animate-pulse" />
             Testimonials
           </div>
 
-          <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight mb-4">
+          <h2 className="text-4xl md:text-5xl font-extrabold text-[#000000] tracking-tight mb-4">
             What Our Users Are Saying
           </h2>
 
-          <p className="text-gray-400 text-sm max-w-sm mx-auto leading-relaxed">
-            We are always improving, driven by real feedback from the healthcare
-            professionals and organisations who use our platform every day.
+          <p className="text-[#000000] text-sm max-w-sm mx-auto leading-relaxed">
+            We are constantly improving our software with feedback from the best teams in the world
           </p>
         </div>
 
@@ -56,10 +55,10 @@ export default function Testimonials() {
           {testimonials.map((t) => (
             <div
               key={t.name}
-              className="bg-white rounded-2xl p-5 flex flex-col justify-between border border-[#F0C886] border-r-[3px] border-b-4 transition-colors duration-300 hover:border-[#E8B567]"
+              className="bg-white rounded-2xl p-5 flex flex-col justify-between border border-[#FFC77D] border-r-[6px] border-b-6 border-[3px] transition-colors duration-300 hover:border-[#E8B567]"
             >
               {/* Quote text */}
-              <p className="text-gray-500 text-xs leading-relaxed mb-6">
+              <p className="text-[#1F1F1F] text-xs leading-relaxed mb-6">
                 {t.quote}
               </p>
 
@@ -75,10 +74,10 @@ export default function Testimonials() {
                   />
                 </div>
                 <div>
-                  <p className="text-xs font-bold text-gray-900 leading-tight">
+                  <p className="text-xs font-bold text-[#1F1F1F] leading-tight">
                     {t.name}
                   </p>
-                  <p className="text-[10px] text-gray-400 leading-tight mt-0.5">
+                  <p className="text-[10px] text-[#1F1F1F] leading-tight mt-0.5">
                     {t.role}
                   </p>
                 </div>

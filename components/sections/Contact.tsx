@@ -13,14 +13,14 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-16 lg:py-24 px-5 lg:px-6 bg-[#F7F7F7]">
+    <section id="contact" className="py-16 lg:py-24 px-5 lg:px-6 bg-[#F5F5F5]">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-10 lg:mb-14">
-          <div className="inline-flex items-center gap-2 bg-[#F5EBDB] border border-[#FFC77D]/40 rounded-full px-4 py-1.5 text-xs text-gray-700 font-semibold mb-5">
-            <span className="w-2 h-2 bg-[#87CEEA] rounded-full" />
+          <div className="inline-flex items-center gap-2 bg-[#F5EBDB] rounded-full px-[20px] py-[15px] text-sm border-none text-[#000000] mb-5">
+            <span className="w-[16px] h-[16px] bg-[#16A1FD] rounded-full animate-pulse" />
             Get In Touch
           </div>
-          <h2 className="text-3xl lg:text-5xl font-extrabold text-gray-900">
+          <h2 className="text-3xl lg:text-5xl font-extrabold text-[#000000]">
             Contact Us
           </h2>
         </div>
@@ -63,14 +63,12 @@ export default function Contact() {
               </div>
             ) : (
               <>
-                <p className="text-gray-500 text-sm leading-relaxed mb-7 max-w-md">
-                  Our health experts are here to address your questions. Help us
-                  understand your issue. We&apos;d love to hear from you to
-                  discuss your issue more.
+                <p className="text-[#052919] text-sm leading-relaxed mb-7 max-w-md">
+                  Our team expert would be delighted to answer any questions you may have. Plsease use the form to drop us a note.
                 </p>
                 <div className="space-y-4 lg:space-y-5">
                   <div>
-                    <label className="block text-sm font-semibold text-gray-800 mb-2">
+                    <label className="block text-sm font-semibold text-[#052919] mb-2">
                       Name
                     </label>
                     <input
@@ -84,7 +82,7 @@ export default function Contact() {
                     />
                   </div>
                   <div>
-                    <label className="block text-sm font-semibold text-gray-800 mb-2">
+                    <label className="block text-sm font-semibold text-[#052919] mb-2">
                       Email Address
                     </label>
                     <input
@@ -98,7 +96,7 @@ export default function Contact() {
                     />
                   </div>
                   <div>
-                    <label className="block text-sm font-semibold text-gray-800 mb-2">
+                    <label className="block text-sm font-semibold text-[#052919] mb-2">
                       Message
                     </label>
                     <textarea
@@ -113,7 +111,7 @@ export default function Contact() {
                   </div>
                   <button
                     onClick={handleSubmit}
-                    className="bg-[#2E865E] text-white font-bold px-8 py-3.5 rounded hover:bg-[#236B4A] transition-all shadow-md shadow-[#2E865E]/20 hover:-translate-y-0.5 text-sm"
+                    className="bg-[#2E865E] text-white font-bold px-8 py-3.5 rounded-[15px] hover:bg-[#236B4A] transition-all shadow-md shadow-[#2E865E]/20 hover:-translate-y-0.5 text-sm"
                   >
                     Send Message
                   </button>

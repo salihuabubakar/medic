@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -23,18 +24,22 @@ export default function Navbar() {
   return (
     <nav
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
-        scrolled ? "bg-[#F3EAD9]/95 backdrop-blur-md shadow-sm" : "bg-[#F3EAD9]"
+        scrolled ? "bg-[#F3EAD9]/95 backdrop-blur-md shadow-sm" : "bg-[#F5EBDB]"
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         <div className="flex items-center justify-between py-5">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 group">
-            <div className="w-7 h-7 rounded-full bg-[#FFC77D] flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
-              <span className="text-white text-xs font-bold">M</span>
-            </div>
-            <span className="font-bold text-[#3A8A63] text-base tracking-tight">
-              Medico Link
+            <Image
+              src="/assets/logo.svg"
+              alt="Medics Link logo"
+              width={28}
+              height={29}
+              className="group-hover:scale-105 transition-transform"
+            />
+            <span className="font-bold text-[#2E865E] text-base tracking-tight">
+              Medics Link
             </span>
           </Link>
 
@@ -53,7 +58,7 @@ export default function Navbar() {
           <div className="hidden min-[800px]:block shrink-0">
             <a
               href="#"
-              className="bg-[#3A8A63] text-white text-[15px] font-semibold px-7 py-2.5 rounded hover:bg-[#2E865E] transition-colors"
+              className="bg-[#3A8A63] text-white text-[15px] font-semibold px-7 py-2.5 rounded-[15px] hover:bg-[#2E865E] transition-colors"
             >
               Download App
             </a>
@@ -92,7 +97,7 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {menuOpen && (
-        <div className="min-[800px]:hidden bg-[#F3EAD9] border-t border-[#FFC77D]/30 px-6 py-4 space-y-3">
+        <div className="min-[800px]:hidden bg-[#F5EBDB] border-t border-[#FFC77D]/30 px-6 py-4 space-y-3">
           {links.map((l) => (
             <a
               key={l.label}
@@ -105,7 +110,7 @@ export default function Navbar() {
           ))}
           <a
             href="#"
-            className="block bg-[#3A8A63] text-white text-sm font-bold px-5 py-3 rounded text-center mt-3"
+            className="block bg-[#3A8A63] text-white text-sm font-bold px-5 py-3 rounded-xl text-center mt-3"
           >
             Download App
           </a>
